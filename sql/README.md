@@ -1,3 +1,4 @@
+
 # Phụ lục SQL - Chương 4
 
 Chạy lần lượt ba tệp trong SQL Server trên cơ sở dữ liệu `KLTN` trống. Sử dụng công cụ hỗ trợ dấu phân tách `GO`, chẳng hạn SQL Server Management Studio.
